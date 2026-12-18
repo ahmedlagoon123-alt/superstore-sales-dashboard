@@ -10,3 +10,7 @@ Sales analysis of the Superstore dataset (Jan 2015 - Dec 2018).
 - Technology is the top category by sales.
 - West is the strongest region and South is the weakest.
 - Sales grew every year from 2016 to 2018, and peaked in Sep, Nov and Dec.
+
+## Tools
+- Power BI (dashboard)
+- GitHub (version control)
